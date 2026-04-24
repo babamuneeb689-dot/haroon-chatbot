@@ -1,0 +1,12 @@
+# Local environment variables (Contains your API Key)
+.env
+
+# Python bytecode and cache
+__pycache__/
+*.pyc
+
+# Local recipe history folder (if you haven't deleted it yet)
+recipe_history/
+
+# Streamlit local configuration
+.streamlit/
